@@ -27,7 +27,7 @@ What I learned: ...
 8. Finish `day-15/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output.png` and add the line `![output](output.png)`.
 9. Save it on GitHub: `git add .` then `git commit -m "Day 15: Project: release and demo"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
 10. Make the release: on https://github.com/<your-username>/cbc-internship-cloud/releases/new type the tag `v1.0`, the title `v1.0` and press Publish release (or run the git lines the check prints).
-11. Copy the release address, https://github.com/<your-username>/cbc-internship-cloud/releases/tag/v1.0, paste it in the box below and press Send.
+11. Open https://github.com/<your-username>/cbc-internship-cloud/tree/main/day-15 and check your files are there. Send that folder link in the box below (v2513: the Send check wants the folder; your release shows on the repo page).
 12. Share your demo post on LinkedIn (the ready post and your progress image are in this panel) and paste the post link back.
 13. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-cloud` first. Still stuck: ask in the class Q&A with a screenshot.
 

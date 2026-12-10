@@ -8,8 +8,10 @@ What I learned: ...
 
 ![output](output.png)
 
+> How: open Day 8 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above (keep the picture line).
+
 ---
-<details><summary>Today's steps (the same as in your classroom)</summary>
+<details><summary>Only if you use a laptop with Git (not needed in the browser)</summary>
 
 ## Learn
 - Every push runs the tests on a clean machine

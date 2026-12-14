@@ -25,11 +25,12 @@ What I learned: ...
 4. Make the file `day-01/inventory.sh`: in VS Code press File > New File, paste the whole Script above, press Ctrl + S (Mac: Cmd + S) and save it as `day-01/inventory.sh`. Colab: start a new cell with the line `%%writefile day-01/inventory.sh`, paste the script under it and run the cell.
 5. Run it from the repo folder: `bash day-01/inventory.sh`. Colab: `!bash day-01/inventory.sh`.
 6. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4) and save it as `output_day1.png`.
-7. Add one more line of your own (for example the server with the highest CPU) and run again.
-8. Finish `day-01/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day1.png` and add the line `![output](output_day1.png)`.
-9. Save it on GitHub: `git add .` then `git commit -m "Day 1: Linux and the shell"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
-10. Open https://github.com/<your-username>/cbc-internship-cloud/tree/main/day-01 and check your files are there. Copy that address, paste it in the Day 1 box below and press Send. Day 2 opens at once.
-11. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-cloud` first. Still stuck: ask in the class Q&A with a screenshot.
+7. Make YOUR practice data: in the top folder of your repo run `python make_my_data.py` your set number (it is in your classroom) (in Colab: !`python make_my_data.py` your set number (it is in your classroom)). It fills data/ with the numbers of your set, so your answers are your own.
+8. Add one more line of your own (for example the server with the highest CPU) and run again.
+9. Finish `day-01/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day1.png` and add the line `![output](output_day1.png)`.
+10. Save it on GitHub: `git add .` then `git commit -m "Day 1: Linux and the shell"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
+11. Open https://github.com/<your-username>/cbc-internship-cloud/tree/main/day-01 and check your files are there. Copy that address, paste it in the Day 1 box below and press Send. Day 2 opens at once.
+12. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-cloud` first. Still stuck: ask in the class Q&A with a screenshot.
 
 ## Task
 With shell commands only, count the log lines and the 5xx errors, list the top 3 visitor IPs and find the server with the fullest disk.

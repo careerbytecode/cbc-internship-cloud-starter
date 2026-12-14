@@ -18,5 +18,6 @@ Run every script from this folder, for example `python day-01/...`.
 - `data/desired.yaml`
 - `data/current.json`
 - `app/hello.py`
+- `make_my_data.py`
 
 CareerByteCode Team
